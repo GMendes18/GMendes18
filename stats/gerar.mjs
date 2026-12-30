@@ -132,4 +132,7 @@ ${escreve("titulo", t.titulo, M, 84, 46, PAPEL)}${escreve("texto", t.mes, W - M,
 ${escreve("texto", t.linguagens, M, 550, 23, PAPEL)}${faixa}${legenda}
 </g></svg>\n`);
 }
+// A página do portfólio lê este arquivo.
+const pullRequestsExato = vivos > FIXOS.pullRequests;
+await writeFile(new URL("numeros.json", import.meta.url), `${JSON.stringify({ contribuicoes: totalGeral, dias, desde: +meses[0].mes.slice(0, 4), pullRequests: pullRequestsExato ? vivos : FIXOS.pullRequests, pullRequestsExato })}\n`);
 console.log(totalGeral, "contribuições,", dias, "dias,", meses.length, "meses");
