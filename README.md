@@ -1,5 +1,7 @@
 <a href="https://gmendesdev.vercel.app/"><img src="assets/ilha-pt.svg" alt="Gabriel Mendes percorre uma ilha em preto e branco e devolve a cor a cada projeto." width="100%"></a>
 
+<img src="assets/numeros-pt.svg" alt="Total de contribuições, dias com código e pull requests" width="100%">
+
 <p align="center">
 <a href="https://gmendesdev.vercel.app/"><img src="assets/botao-portfolio-pt.svg" alt="Ver portfólio" height="46"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/gabriel-mendes18"><img src="assets/botao-linkedin.svg" alt="LinkedIn" height="46"></a>
@@ -10,14 +12,14 @@ Crio produtos digitais de ponta a ponta, de sites e MVPs a sistemas de gestão, 
 ### Abra um lugar da ilha para ver o projeto
 
 <details>
-<summary><b>Equipes de agentes de IA</b>: Cinco bots que levam um chamado da fila até a resposta.</summary>
+<summary><b>Equipes de agentes de IA</b>: Bots que dividem o trabalho e entregam do pedido à resposta.</summary>
 <br>
 
-<img src="assets/guilda.webp" alt="Fila, plano, execução, revisão e resposta" width="100%">
+<img src="assets/guilda.webp" alt="Exemplo de equipe: fila, plano, execução, revisão e resposta" width="100%">
 
-Montei uma equipe de cinco bots para o atendimento técnico da empresa. Cada um cuida de uma etapa, e uma pessoa aprova o plano e a resposta final. Também crio bots de atendimento para WhatsApp e automações que ligam os sistemas que a empresa já usa.
+Monto equipes de bots do tamanho que cada processo pede e tenho vários projetos rodando assim. Um exemplo é o atendimento técnico da empresa: cada bot cuida de uma etapa, e uma pessoa aprova o plano e a resposta final. Também crio bots de atendimento para WhatsApp e automações que ligam os sistemas que a empresa já usa.
 
-- Fila, plano, execução, revisão e resposta
+- Exemplo de equipe: fila, plano, execução, revisão e resposta
 - Aprovação humana nas decisões
 - Atendimento no WhatsApp
 - Integração com sistemas existentes
@@ -98,8 +100,8 @@ Trabalho no ecossistema do Clube Certo, das APIs aos aplicativos e painéis. Est
 
 </details>
 
-### GitHub em números
+### Minha evolução no GitHub
 
-<img src="assets/stats-pt.svg" alt="Contribuições por semana, pull requests e linguagens mais usadas" width="100%">
+<img src="assets/stats-pt.svg" alt="Contribuições por mês e linguagens mais usadas" width="100%">
 
 <p align="right"><sub><a href="README.en.md">Read in English</a></sub></p>

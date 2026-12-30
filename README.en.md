@@ -1,5 +1,7 @@
 <a href="https://gmendesdev.vercel.app/"><img src="assets/ilha-en.svg" alt="Gabriel Mendes walks across a black-and-white island and brings the colour back to each project." width="100%"></a>
 
+<img src="assets/numeros-en.svg" alt="Total contributions, days with code and pull requests" width="100%">
+
 <p align="center">
 <a href="https://gmendesdev.vercel.app/"><img src="assets/botao-portfolio-en.svg" alt="View portfolio" height="46"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/gabriel-mendes18"><img src="assets/botao-linkedin.svg" alt="LinkedIn" height="46"></a>
@@ -10,14 +12,14 @@ I build digital products end to end, from websites and MVPs to management system
 ### Open a place on the island to see the project
 
 <details>
-<summary><b>AI agent teams</b>: Five bots that take a ticket from the queue to the reply.</summary>
+<summary><b>AI agent teams</b>: Bots that split the work and deliver from request to reply.</summary>
 <br>
 
-<img src="assets/guilda.webp" alt="Queue, plan, execution, review and reply" width="100%">
+<img src="assets/guilda.webp" alt="Example team: queue, plan, execution, review and reply" width="100%">
 
-I built a team of five bots for the company's technical support. Each one handles a stage, and a person approves the plan and the final reply. I also create WhatsApp support bots and automations that connect the systems a company already uses.
+I build bot teams sized to each process, and several of my projects run this way. One example is the company's technical support: each bot handles a stage, and a person approves the plan and the final reply. I also create WhatsApp support bots and automations that connect the systems a company already uses.
 
-- Queue, plan, execution, review and reply
+- Example team: queue, plan, execution, review and reply
 - Human approval on decisions
 - WhatsApp support
 - Integration with existing systems
@@ -98,8 +100,8 @@ I work across the Clube Certo ecosystem, from APIs to apps and dashboards. These
 
 </details>
 
-### GitHub in numbers
+### My growth on GitHub
 
-<img src="assets/stats-en.svg" alt="Weekly contributions, pull requests and most used languages" width="100%">
+<img src="assets/stats-en.svg" alt="Contributions per month and most used languages" width="100%">
 
 <p align="right"><sub><a href="README.md">Ler em português</a></sub></p>

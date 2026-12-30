@@ -14,8 +14,9 @@ jobs:
       - run: node stats/gerar.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
       - run: |
-          git add assets/stats-pt.svg assets/stats-en.svg
+          git add assets/numeros-*.svg assets/stats-*.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
