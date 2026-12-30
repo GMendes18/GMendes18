@@ -98,4 +98,8 @@ I work across the Clube Certo ecosystem, from APIs to apps and dashboards. These
 
 </details>
 
+### GitHub in numbers
+
+<img src="assets/stats-en.svg" alt="Weekly contributions, pull requests and most used languages" width="100%">
+
 <p align="right"><sub><a href="README.md">Ler em português</a></sub></p>

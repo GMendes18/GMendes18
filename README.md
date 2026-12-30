@@ -98,4 +98,8 @@ Trabalho no ecossistema do Clube Certo, das APIs aos aplicativos e painéis. Est
 
 </details>
 
+### GitHub em números
+
+<img src="assets/stats-pt.svg" alt="Contribuições por semana, pull requests e linguagens mais usadas" width="100%">
+
 <p align="right"><sub><a href="README.en.md">Read in English</a></sub></p>
