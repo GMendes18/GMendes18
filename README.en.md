@@ -87,8 +87,10 @@ I set up a production line of AI agents that covers script, character design, vo
 
 <img src="assets/distrito.webp" alt="Mystery box, Points wallet, Raffles, Video recap" width="100%">
 
-I work across the Clube Certo ecosystem, from APIs to apps and dashboards. These are some of the experiences I built for its members.
+I work across the Clube Certo ecosystem, where I have delivered thousands of integrations and build complete applications, from APIs to apps and dashboards. The images show some of the experiences I created for its members.
 
+- Thousands of integrations
+- Complete applications
 - Mystery box opening
 - Points wallet with Pix cash-out
 - Raffles with lucky numbers

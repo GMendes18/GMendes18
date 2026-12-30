@@ -87,8 +87,10 @@ Montei uma linha de produção com agentes de IA que reúne roteiro, criação d
 
 <img src="assets/distrito.webp" alt="Caixa surpresa, Carteira de pontos, Sorteios, Retrospectiva em vídeo" width="100%">
 
-Trabalho no ecossistema do Clube Certo, das APIs aos aplicativos e painéis. Estas são algumas das experiências que desenvolvi para os associados.
+Trabalho no ecossistema do Clube Certo, onde já fiz milhares de integrações e desenvolvo aplicações completas, das APIs aos aplicativos e painéis. As imagens mostram algumas das experiências que criei para os associados.
 
+- Milhares de integrações
+- Aplicações completas
 - Abertura da caixa surpresa
 - Carteira de pontos com resgate por Pix
 - Sorteios com números da sorte
