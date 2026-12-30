@@ -1,9 +1,9 @@
-<a href="https://gmendesdev.vercel.app/"><img src="assets/ilha-en.svg" alt="Gabriel Mendes walks across a black-and-white island and brings the colour back to each project." width="100%"></a>
+<a href="https://gmendes-dev.vercel.app/"><img src="assets/ilha-en.svg" alt="Gabriel Mendes walks across a black-and-white island and brings the colour back to each project." width="100%"></a>
 
 <img src="assets/numeros-en.svg" alt="Total contributions, days with code and pull requests" width="100%">
 
 <p align="center">
-<a href="https://gmendesdev.vercel.app/"><img src="assets/botao-portfolio-en.svg" alt="View portfolio" height="46"></a>&nbsp;&nbsp;
+<a href="https://gmendes-dev.vercel.app/"><img src="assets/botao-portfolio-en.svg" alt="View portfolio" height="46"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/gabriel-mendes18"><img src="assets/botao-linkedin.svg" alt="LinkedIn" height="46"></a>
 </p>
 
@@ -34,12 +34,12 @@ I build bot teams sized to each process, and several of my projects run this way
 
 <img src="assets/torre.webp" alt="Character customisation, Body module" width="100%">
 
-I created an app that turns habits, quests and goals into XP and unlocks outfits and effects at each rank. The Body module tracks workouts, meals and progress.
+I created an app that turns habits, quests and goals into XP and unlocks outfits and effects at each rank. It connects to the phone's health app and to a smartwatch to track steps, and brings together sleep, weight and energy. With that data, workouts and diet adapt to each person's progress.
 
-- Habits and routines
-- Quests and goals
-- XP, levels and ranks
-- Workouts and progress
+- Quests, XP and ranks
+- Smartwatch steps through the health app
+- Workouts that change with progress
+- Diet adjusted to your data
 
 **Technologies:** Next.js, TypeScript, Supabase, Framer Motion
 
@@ -68,9 +68,9 @@ A platform in development, with spaces for teachers and students. It brings toge
 <summary><b>Cena em Código</b>: Animated videos produced by AI agents.</summary>
 <br>
 
-<img src="assets/estudio.webp" alt="The origin of New Year's Eve, Where heart of palm comes from, The colours of Christmas" width="100%">
+<img src="assets/estudio.webp" alt="Sua Vez na Trama, Where caipirinha came from, Where OK came from" width="100%">
 
-I set up a production line of AI agents that covers script, character design, voice-over and editing for explainer videos.
+I set up a production line of AI agents that covers script, character design, voice-over and editing. It produces trivia videos and Sua Vez na Trama, an animated series where the audience chooses where the story goes.
 
 - Script and direction
 - Consistent characters
@@ -79,24 +79,27 @@ I set up a production line of AI agents that covers script, character design, vo
 
 **Technologies:** Python, JavaScript, Canvas, FFmpeg, OpenBot
 
+[Watch Sua Vez na Trama](https://www.tiktok.com/@suaveznatrama)
+
 </details>
 
 <details>
-<summary><b>Clube Certo</b>: Points, raffles and prizes in a benefits club.</summary>
+<summary><b>Clube Certo</b>: Benefits, prizes and Ive, the company's AI assistant.</summary>
 <br>
 
-<img src="assets/distrito.webp" alt="Mystery box, Points wallet, Raffles, Video recap" width="100%">
+<img src="assets/distrito.webp" alt="Ive, AI assistant, Mystery box, Points wallet, Raffles" width="100%">
 
-I work across the Clube Certo ecosystem, where I have delivered thousands of integrations and build complete applications, from APIs to apps and dashboards. The images show some of the experiences I created for its members.
+I work across the Clube Certo ecosystem, where I have delivered thousands of integrations and build complete applications, from APIs to apps and dashboards. I created Ive, the AI assistant for employees, and points and prize experiences for members.
+
+**Ive, the AI assistant I created for the company.** Ive connects the company's systems and helps employees in every department with the internal tools they use every day. She answers questions citing the source, helps open tickets, talks over WhatsApp and monitors systems and security.
 
 - Thousands of integrations
 - Complete applications
-- Mystery box opening
+- Prize wheel and mystery box
 - Points wallet with Pix cash-out
 - Raffles with lucky numbers
-- Yearly video generated for each company
 
-**Technologies:** Vue, React, Node.js, MySQL
+**Technologies:** Vue, React, Node.js, MySQL, Redis, Gemini
 
 <sub>Screenshots use demo data.</sub>
 

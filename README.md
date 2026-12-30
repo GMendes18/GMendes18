@@ -1,9 +1,9 @@
-<a href="https://gmendesdev.vercel.app/"><img src="assets/ilha-pt.svg" alt="Gabriel Mendes percorre uma ilha em preto e branco e devolve a cor a cada projeto." width="100%"></a>
+<a href="https://gmendes-dev.vercel.app/"><img src="assets/ilha-pt.svg" alt="Gabriel Mendes percorre uma ilha em preto e branco e devolve a cor a cada projeto." width="100%"></a>
 
 <img src="assets/numeros-pt.svg" alt="Total de contribuições, dias com código e pull requests" width="100%">
 
 <p align="center">
-<a href="https://gmendesdev.vercel.app/"><img src="assets/botao-portfolio-pt.svg" alt="Ver portfólio" height="46"></a>&nbsp;&nbsp;
+<a href="https://gmendes-dev.vercel.app/"><img src="assets/botao-portfolio-pt.svg" alt="Ver portfólio" height="46"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/gabriel-mendes18"><img src="assets/botao-linkedin.svg" alt="LinkedIn" height="46"></a>
 </p>
 
@@ -34,12 +34,12 @@ Monto equipes de bots do tamanho que cada processo pede e tenho vários projetos
 
 <img src="assets/torre.webp" alt="Personalização do personagem, Módulo Corpo" width="100%">
 
-Criei um app que transforma hábitos, missões e metas em XP e libera roupas e efeitos a cada rank. O módulo Corpo acompanha treinos, alimentação e progresso.
+Criei um app que transforma hábitos, missões e metas em XP e libera roupas e efeitos a cada rank. Ele se conecta ao app de saúde e ao relógio para acompanhar os passos e reúne sono, peso e energia. Com esses dados, o treino e a dieta se adaptam à evolução de cada pessoa.
 
-- Hábitos e rotinas
-- Missões e metas
-- XP, níveis e ranks
-- Treinos e progresso
+- Missões, XP e ranks
+- Passos do relógio pelo app de saúde
+- Treino que muda com a evolução
+- Dieta ajustada aos seus dados
 
 **Tecnologias:** Next.js, TypeScript, Supabase, Framer Motion
 
@@ -68,9 +68,9 @@ Plataforma em desenvolvimento, com ambientes para professores e alunos. Reúne s
 <summary><b>Cena em Código</b>: Vídeos animados produzidos por agentes de IA.</summary>
 <br>
 
-<img src="assets/estudio.webp" alt="A origem do réveillon, De onde vem o palmito, As cores do Natal" width="100%">
+<img src="assets/estudio.webp" alt="Sua Vez na Trama, De onde veio a caipirinha, De onde veio o OK" width="100%">
 
-Montei uma linha de produção com agentes de IA que reúne roteiro, criação de personagens, narração e montagem de vídeos explicativos.
+Montei uma linha de produção com agentes de IA que reúne roteiro, criação de personagens, narração e montagem. Dela saem vídeos de curiosidades e a Sua Vez na Trama, série animada em que o público escolhe o rumo da história.
 
 - Roteiro e direção
 - Personagens consistentes
@@ -79,24 +79,27 @@ Montei uma linha de produção com agentes de IA que reúne roteiro, criação d
 
 **Tecnologias:** Python, JavaScript, Canvas, FFmpeg, OpenBot
 
+[Ver Sua Vez na Trama](https://www.tiktok.com/@suaveznatrama)
+
 </details>
 
 <details>
-<summary><b>Clube Certo</b>: Pontos, sorteios e prêmios em um clube de benefícios.</summary>
+<summary><b>Clube Certo</b>: Benefícios, prêmios e a Ive, assistente de IA da empresa.</summary>
 <br>
 
-<img src="assets/distrito.webp" alt="Caixa surpresa, Carteira de pontos, Sorteios, Retrospectiva em vídeo" width="100%">
+<img src="assets/distrito.webp" alt="Ive, assistente de IA, Caixa surpresa, Carteira de pontos, Sorteios" width="100%">
 
-Trabalho no ecossistema do Clube Certo, onde já fiz milhares de integrações e desenvolvo aplicações completas, das APIs aos aplicativos e painéis. As imagens mostram algumas das experiências que criei para os associados.
+Trabalho no ecossistema do Clube Certo, onde já fiz milhares de integrações e desenvolvo aplicações completas, das APIs aos aplicativos e painéis. Criei a Ive, assistente de IA dos colaboradores, e experiências de pontos e prêmios para os associados.
+
+**Ive, a assistente de IA que criei para a empresa.** A Ive conecta os sistemas da empresa e ajuda colaboradores de todos os setores nas ferramentas internas que usam no dia a dia. Ela responde dúvidas citando a fonte, ajuda a abrir chamados, conversa pelo WhatsApp e monitora sistemas e segurança.
 
 - Milhares de integrações
 - Aplicações completas
-- Abertura da caixa surpresa
+- Roleta e caixa surpresa com prêmios
 - Carteira de pontos com resgate por Pix
 - Sorteios com números da sorte
-- Vídeo anual gerado para cada empresa
 
-**Tecnologias:** Vue, React, Node.js, MySQL
+**Tecnologias:** Vue, React, Node.js, MySQL, Redis, Gemini
 
 <sub>Capturas com dados de demonstração.</sub>
 
