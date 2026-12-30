@@ -1,0 +1,101 @@
+<a href="https://gmendesdev.vercel.app/"><img src="assets/ilha-en.svg" alt="Gabriel Mendes walks across a black-and-white island and brings the colour back to each project." width="100%"></a>
+
+<p align="center">
+<a href="https://gmendesdev.vercel.app/"><img src="assets/botao-portfolio-en.svg" alt="View portfolio" height="46"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/gabriel-mendes18"><img src="assets/botao-linkedin.svg" alt="LinkedIn" height="46"></a>
+</p>
+
+I build digital products end to end, from websites and MVPs to management systems, APIs and integrations. I also set up teams of AI agents that automate work inside companies.
+
+### Open a place on the island to see the project
+
+<details>
+<summary><b>AI agent teams</b>: Five bots that take a ticket from the queue to the reply.</summary>
+<br>
+
+<img src="assets/guilda.webp" alt="Queue, plan, execution, review and reply" width="100%">
+
+I built a team of five bots for the company's technical support. Each one handles a stage, and a person approves the plan and the final reply. I also create WhatsApp support bots and automations that connect the systems a company already uses.
+
+- Queue, plan, execution, review and reply
+- Human approval on decisions
+- WhatsApp support
+- Integration with existing systems
+
+**Technologies:** OpenBot, Claude, Codex, Node.js, MCP
+
+</details>
+
+<details>
+<summary><b>Gazenith</b>: Habits and goals with RPG progression.</summary>
+<br>
+
+<img src="assets/torre.webp" alt="Character customisation, Body module" width="100%">
+
+I created an app that turns habits, quests and goals into XP and unlocks outfits and effects at each rank. The Body module tracks workouts, meals and progress.
+
+- Habits and routines
+- Quests and goals
+- XP, levels and ranks
+- Workouts and progress
+
+**Technologies:** Next.js, TypeScript, Supabase, Framer Motion
+
+[Open Gazenith](https://solo-leveling-pwa-nine.vercel.app/)
+
+</details>
+
+<details>
+<summary><b>MedBoard</b>: Study platform for medical residency.</summary>
+<br>
+
+<img src="assets/observatorio.webp" alt="Sign-in screen" width="100%">
+
+A platform in development, with spaces for teachers and students. It brings together mock exams, schedules, performance charts and achievements.
+
+- Mock exam library
+- Personalised schedules
+- Performance charts
+- Chat with the teacher
+
+**Technologies:** Nuxt 3, NestJS, Prisma, Supabase, PostgreSQL
+
+</details>
+
+<details>
+<summary><b>Cena em Código</b>: Animated videos produced by AI agents.</summary>
+<br>
+
+<img src="assets/estudio.webp" alt="The origin of New Year's Eve, Where heart of palm comes from, The colours of Christmas" width="100%">
+
+I set up a production line of AI agents that covers script, character design, voice-over and editing for explainer videos.
+
+- Script and direction
+- Consistent characters
+- Voice-over and captions
+- Automatic editing
+
+**Technologies:** Python, JavaScript, Canvas, FFmpeg, OpenBot
+
+</details>
+
+<details>
+<summary><b>Clube Certo</b>: Points, raffles and prizes in a benefits club.</summary>
+<br>
+
+<img src="assets/distrito.webp" alt="Mystery box, Points wallet, Raffles, Video recap" width="100%">
+
+I work across the Clube Certo ecosystem, from APIs to apps and dashboards. These are some of the experiences I built for its members.
+
+- Mystery box opening
+- Points wallet with Pix cash-out
+- Raffles with lucky numbers
+- Yearly video generated for each company
+
+**Technologies:** Vue, React, Node.js, MySQL
+
+<sub>Screenshots use demo data.</sub>
+
+</details>
+
+<p align="right"><sub><a href="README.md">Ler em português</a></sub></p>
