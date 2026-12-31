@@ -19,7 +19,7 @@ I build digital products end to end, from websites and MVPs to management system
 
 I build bot teams sized to each process, and several of my projects run this way. One example is the company's technical support: each bot handles a stage, and a person approves the plan and the final reply. I also create WhatsApp support bots and automations that connect the systems a company already uses.
 
-**What changed:** Productivity took off: tickets get solved and new features get delivered much faster.
+**What changed:** The average went from 10 to 30 tickets solved per day, and new features get delivered much faster.
 
 - Example team: queue, plan, execution, review and reply
 - Human approval on decisions

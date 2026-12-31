@@ -19,7 +19,7 @@ Crio produtos digitais de ponta a ponta, de sites e MVPs a sistemas de gestão, 
 
 Monto equipes de bots do tamanho que cada processo pede e tenho vários projetos rodando assim. Um exemplo é o atendimento técnico da empresa: cada bot cuida de uma etapa, e uma pessoa aprova o plano e a resposta final. Também crio bots de atendimento para WhatsApp e automações que ligam os sistemas que a empresa já usa.
 
-**O que mudou:** A produtividade disparou: chamados são resolvidos e novas funções são entregues muito mais rápido.
+**O que mudou:** A média passou de 10 para 30 chamados resolvidos por dia, e novas funções são entregues muito mais rápido.
 
 - Exemplo de equipe: fila, plano, execução, revisão e resposta
 - Aprovação humana nas decisões
