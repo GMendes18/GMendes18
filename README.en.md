@@ -19,12 +19,14 @@ I build digital products end to end, from websites and MVPs to management system
 
 I build bot teams sized to each process, and several of my projects run this way. One example is the company's technical support: each bot handles a stage, and a person approves the plan and the final reply. I also create WhatsApp support bots and automations that connect the systems a company already uses.
 
+**What changed:** Productivity took off: tickets get solved and new features get delivered much faster.
+
 - Example team: queue, plan, execution, review and reply
 - Human approval on decisions
 - WhatsApp support
 - Integration with existing systems
 
-**Technologies:** OpenBot, Claude, Codex, Node.js, MCP
+**Technologies:** Claude, Codex, Node.js, MCP
 
 </details>
 
@@ -53,14 +55,18 @@ I created an app that turns habits, quests and goals into XP and unlocks outfits
 
 <img src="assets/observatorio.webp" alt="Sign-in screen" width="100%">
 
-A platform in development, with spaces for teachers and students. It brings together mock exams, schedules, performance charts and achievements.
+A platform with spaces for tutors and students. It brings mock exams, schedules, performance charts and achievements together in one place.
+
+**What changed:** It helped residency tutors and students study more easily and arrive better prepared to pass their exams.
 
 - Mock exam library
 - Personalised schedules
 - Performance charts
-- Chat with the teacher
+- Chat with the tutor
 
 **Technologies:** Nuxt 3, NestJS, Prisma, Supabase, PostgreSQL
+
+<sub>The platform is currently offline.</sub>
 
 </details>
 
@@ -72,12 +78,14 @@ A platform in development, with spaces for teachers and students. It brings toge
 
 I set up a production line of AI agents that covers script, character design, voice-over and editing. It produces trivia videos and Sua Vez na Trama, an animated series where the audience chooses where the story goes.
 
+**What it brings to a business:** Companies and brands get videos for campaigns, advertising and social media. Creators can publish often and grow their channels.
+
 - Script and direction
 - Consistent characters
 - Voice-over and captions
 - Automatic editing
 
-**Technologies:** Python, JavaScript, Canvas, FFmpeg, OpenBot
+**Technologies:** Python, JavaScript, Canvas, FFmpeg
 
 [Watch Sua Vez na Trama](https://www.tiktok.com/@suaveznatrama)
 
@@ -89,11 +97,13 @@ I set up a production line of AI agents that covers script, character design, vo
 
 <img src="assets/distrito.webp" alt="Ive, AI assistant, Mystery box, Points wallet, Raffles" width="100%">
 
-I work across the Clube Certo ecosystem, where I have delivered thousands of integrations and build complete applications, from APIs to apps and dashboards. I created Ive, the AI assistant for employees, and points and prize experiences for members.
+I work across the Clube Certo ecosystem, where I have delivered hundreds of integrations and build complete applications, from APIs to apps and dashboards. I created Ive, the AI assistant for employees, and points and prize experiences for members.
+
+**What changed:** With Ive, work became faster in every department of the company.
 
 **Ive, the AI assistant I created for the company.** Ive connects the company's systems and helps employees in every department with the internal tools they use every day. She answers questions citing the source, helps open tickets, talks over WhatsApp and monitors systems and security.
 
-- Thousands of integrations
+- Hundreds of integrations
 - Complete applications
 - Prize wheel and mystery box
 - Points wallet with Pix cash-out

@@ -19,12 +19,14 @@ Crio produtos digitais de ponta a ponta, de sites e MVPs a sistemas de gestão, 
 
 Monto equipes de bots do tamanho que cada processo pede e tenho vários projetos rodando assim. Um exemplo é o atendimento técnico da empresa: cada bot cuida de uma etapa, e uma pessoa aprova o plano e a resposta final. Também crio bots de atendimento para WhatsApp e automações que ligam os sistemas que a empresa já usa.
 
+**O que mudou:** A produtividade disparou: chamados são resolvidos e novas funções são entregues muito mais rápido.
+
 - Exemplo de equipe: fila, plano, execução, revisão e resposta
 - Aprovação humana nas decisões
 - Atendimento no WhatsApp
 - Integração com sistemas existentes
 
-**Tecnologias:** OpenBot, Claude, Codex, Node.js, MCP
+**Tecnologias:** Claude, Codex, Node.js, MCP
 
 </details>
 
@@ -53,14 +55,18 @@ Criei um app que transforma hábitos, missões e metas em XP e libera roupas e e
 
 <img src="assets/observatorio.webp" alt="Tela de entrada" width="100%">
 
-Plataforma em desenvolvimento, com ambientes para professores e alunos. Reúne simulados, cronogramas, gráficos de desempenho e conquistas.
+Plataforma com ambientes para monitores e estudantes. Reúne simulados, cronogramas, gráficos de desempenho e conquistas em um só lugar.
+
+**O que mudou:** Ajudou monitores e estudantes de residência a estudar com mais praticidade e a chegar mais preparados para passar nas provas.
 
 - Banco de simulados
 - Cronogramas personalizados
 - Gráficos de desempenho
-- Chat com o professor
+- Chat com o monitor
 
 **Tecnologias:** Nuxt 3, NestJS, Prisma, Supabase, PostgreSQL
+
+<sub>No momento, a plataforma não está no ar.</sub>
 
 </details>
 
@@ -72,12 +78,14 @@ Plataforma em desenvolvimento, com ambientes para professores e alunos. Reúne s
 
 Montei uma linha de produção com agentes de IA que reúne roteiro, criação de personagens, narração e montagem. Dela saem vídeos de curiosidades e a Sua Vez na Trama, série animada em que o público escolhe o rumo da história.
 
+**O que isso traz para um negócio:** Empresas e marcas ganham vídeos para campanhas, publicidade e redes sociais. Criadores conseguem publicar com frequência e fazer seus canais crescerem.
+
 - Roteiro e direção
 - Personagens consistentes
 - Narração e legendas
 - Montagem automática
 
-**Tecnologias:** Python, JavaScript, Canvas, FFmpeg, OpenBot
+**Tecnologias:** Python, JavaScript, Canvas, FFmpeg
 
 [Ver Sua Vez na Trama](https://www.tiktok.com/@suaveznatrama)
 
@@ -89,11 +97,13 @@ Montei uma linha de produção com agentes de IA que reúne roteiro, criação d
 
 <img src="assets/distrito.webp" alt="Ive, assistente de IA, Caixa surpresa, Carteira de pontos, Sorteios" width="100%">
 
-Trabalho no ecossistema do Clube Certo, onde já fiz milhares de integrações e desenvolvo aplicações completas, das APIs aos aplicativos e painéis. Criei a Ive, assistente de IA dos colaboradores, e experiências de pontos e prêmios para os associados.
+Trabalho no ecossistema do Clube Certo, onde já fiz centenas de integrações e desenvolvo aplicações completas, das APIs aos aplicativos e painéis. Criei a Ive, assistente de IA dos colaboradores, e experiências de pontos e prêmios para os associados.
+
+**O que mudou:** Com a Ive, o trabalho ficou mais ágil em todos os setores da empresa.
 
 **Ive, a assistente de IA que criei para a empresa.** A Ive conecta os sistemas da empresa e ajuda colaboradores de todos os setores nas ferramentas internas que usam no dia a dia. Ela responde dúvidas citando a fonte, ajuda a abrir chamados, conversa pelo WhatsApp e monitora sistemas e segurança.
 
-- Milhares de integrações
+- Centenas de integrações
 - Aplicações completas
 - Roleta e caixa surpresa com prêmios
 - Carteira de pontos com resgate por Pix
