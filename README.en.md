@@ -103,13 +103,14 @@ I work across the Clube Certo ecosystem, where I have delivered hundreds of inte
 
 **Ive, the AI assistant I created for the company.** Ive connects the company's systems and helps employees in every department with the internal tools they use every day. She answers questions citing the source, helps open tickets, talks over WhatsApp and monitors systems and security.
 
-- Hundreds of integrations
-- Complete applications
-- Prize wheel and mystery box
-- Points wallet with Pix cash-out
-- Raffles with lucky numbers
+- Hundreds of integrations and complete applications
+- APIs moved from the legacy system to the new one with no downtime
+- AWS SQS queues and bulk data processing
+- Around 700,000 messages per day in member management
+- Member area with each client's own branding
+- Points, prize wheels, raffles and Pix cash-out
 
-**Technologies:** Vue, React, Node.js, MySQL, Redis, Gemini
+**Technologies:** Vue, React, Node.js, MySQL, Redis, AWS, Gemini
 
 <sub>Screenshots use demo data.</sub>
 

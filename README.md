@@ -103,13 +103,14 @@ Trabalho no ecossistema do Clube Certo, onde já fiz centenas de integrações e
 
 **Ive, a assistente de IA que criei para a empresa.** A Ive conecta os sistemas da empresa e ajuda colaboradores de todos os setores nas ferramentas internas que usam no dia a dia. Ela responde dúvidas citando a fonte, ajuda a abrir chamados, conversa pelo WhatsApp e monitora sistemas e segurança.
 
-- Centenas de integrações
-- Aplicações completas
-- Roleta e caixa surpresa com prêmios
-- Carteira de pontos com resgate por Pix
-- Sorteios com números da sorte
+- Centenas de integrações e aplicações completas
+- APIs transferidas do sistema legado para o novo, sem parar a produção
+- Filas AWS SQS e processamento de dados em massa
+- Cerca de 700 mil mensagens por dia na gestão de associados
+- Área do associado com a identidade de cada cliente
+- Pontos, roletas, sorteios e resgate por Pix
 
-**Tecnologias:** Vue, React, Node.js, MySQL, Redis, Gemini
+**Tecnologias:** Vue, React, Node.js, MySQL, Redis, AWS, Gemini
 
 <sub>Capturas com dados de demonstração.</sub>
 
